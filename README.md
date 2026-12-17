@@ -1,5 +1,8 @@
 # SSC0961 — Desenvolvimento Web e Mobile
 
+> **Diferenciação (17/12/2026):** este é o repositório da **disciplina** SSC0961 (web/mobile), com estudos e entregas. O produto SIBiSC vive em [sibisc-hub-cultural](https://github.com/RaFeltrim/sibisc-hub-cultural), referenciado aqui. Os dois são mantidos.
+
+
 [![ICMC - USP](https://img.shields.io/badge/USP-ICMC-blue.svg)](https://www.icmc.usp.br/)
 [![Department](https://img.shields.io/badge/Departamento-SSC-informational.svg)](https://www.icmc.usp.br/departamentos/ssc)
 [![Course](https://img.shields.io/badge/Disciplina-SSC0961-brightgreen.svg)](https://edisciplinas.usp.br)
