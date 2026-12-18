@@ -50,20 +50,10 @@ Como fruto dos módulos teóricos, práticos e entregas da disciplina, foram con
 usp-web-mobile-2026/
 │
 ├── 📁 Tópico 0 - Informacoes Gerais/
-│   ├── README.md                                                 # Apresentação docente, horários, plano e regras da disciplina
-│   └── 📁 Material de Apoio/
-│       ├── 2026_Cronograma da disciplina SSC0961 - Desenvolvimento web e mobile.docx.pdf # Cronograma oficial e critérios
-│       ├── 2026_Descrição do projeto SSC0961 - Desenvolvimento web e mobile.docx.pdf     # Diretrizes das entregas 1 e 2
-│       ├── Ementa_Oficial_JúpiterWeb_SSC0961.pdf                 # Programa e bibliografia oficial no JúpiterWeb
-│       ├── Desenvolvimento_Web_e_Mobile_Usp_1_SEM2026.pdf        # Ficha discente e comprovante de matrícula ICMC-USP
-│       ├── Júpiter_Web_Comprovante_Matricula.pdf                 # Comprovante de matrícula no sistema da Pró-Reitoria
-│       └── Historico_Escolar_USP.pdf                             # Histórico escolar emitido pela USP
+│   └── README.md                                                 # Apresentação docente, horários, plano e regras da disciplina
 │
 ├── 📁 Tópico 1 - Introducao e Ecossistema Web/                   # (Semanas 1 e 2)
 │   ├── README.md                                                 # Resumo: História da Web, W3C, HTTP/HTTPS e DevTools
-│   ├── 📁 Material de Apoio/
-│   │   ├── Aula 01 - Introdução ao Desenvolvimento Web e Mobile.pdf # Slides introdutórios da Profa. Lina Garcés
-│   │   └── Aula 02 - Ecossistema de Desenvolvimento na Web.pdf   # Slides de arquitetura web, W3C e protocolos
 │   └── 📁 Entregas/
 │       ├── 📁 Desafio 01 - Website sobre a Web com IA/
 │       │   ├── README.md                                         # Diretrizes e reflexões sobre uso de IA generativa
@@ -76,9 +66,6 @@ usp-web-mobile-2026/
 │
 ├── 📁 Tópico 2 - Desenvolvimento de Aplicativos Moveis/          # (Semanas 3 a 5)
 │   ├── README.md                                                 # Resumo: Nativo vs Híbrido vs PWA, Frameworks e UX Mobile
-│   ├── 📁 Material de Apoio/
-│   │   ├── Aula 3 - Introdução ao Desenvolvimento de Aplicativos Móveis.pdf # Slides de desenvolvimento mobile
-│   │   └── mobile_mockup.png                                     # Mockup de layout mobile
 │   └── 📁 Entregas/
 │       ├── 📁 Atividade 07 - Pagina HTML Puro (Desafio Alura)/
 │       │   ├── README.md                                         # Estruturação semântica HTML5
@@ -94,14 +81,9 @@ usp-web-mobile-2026/
 │
 ├── 📁 Tópico 3 - Backend e Integracao com Banco de Dados/        # (Semana 10)
 │   ├── README.md                                                 # Resumo: Arquitetura de Backend, REST APIs e BaaS Supabase
-│   └── 📁 Material de Apoio/
-│       └── backend .pdf                                          # Slides de backend (Diego Gomes de Santana)
 │
 ├── 📁 Tópico 4 - Qualidade, Testes Automatizados e Seguranca/    # (Semanas 11, 13 e 15)
 │   ├── README.md                                                 # Resumo: Testes Combinatoriais, Selenium/Playwright e OWASP
-│   ├── 📁 Material de Apoio/
-│   │   ├── Aula 06 - Teste Funcional Combinatorial com Selenium.pdf # Slides de teste combinatorial e Selenium
-│   │   └── Sec_USP_2.pdf                                         # Palestra de Segurança Web (Dr. Misael Júnior)
 │   └── 📁 Entregas/
 │       └── 📁 Atividade 11 - Teste Funcional Selenium/
 │           ├── README.md                                         # Tabela de testes, bugs e evidências
