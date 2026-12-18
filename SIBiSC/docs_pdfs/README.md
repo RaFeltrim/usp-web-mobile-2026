@@ -10,5 +10,5 @@ Facilitar leitura, compartilhamento e consulta rápida da documentação do proj
 
 - a fonte oficial continua sendo `SIBiSC/docs/*.md`
 - PDFs aqui devem espelhar documentos oficiais do projeto
-- materiais acadêmicos ou PDFs externos ficam em `SIBiSC/_academic_refs`
+- materiais acadêmicos ou PDFs externos não ficam neste repositório público
 - quando um `.md` relevante mudar, o PDF correspondente deve ser regenerado

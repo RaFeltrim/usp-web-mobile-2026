@@ -36,7 +36,6 @@ O projeto e hiperlocal. Ele liga a comunidade de Sao Carlos ao acervo fisico e a
 
 - [`docs/`](./docs/): documentacao oficial em Markdown
 - [`docs_pdfs/`](./docs_pdfs/): espelhos PDF da documentacao principal
-- [`_academic_refs/`](./_academic_refs/): slides e materiais academicos de apoio
 - [`src/`](./src/): front real do projeto em `Vite + React`
 - [`supabase/`](./supabase/): espaco reservado para schema, migrations e configuracoes de banco
 
